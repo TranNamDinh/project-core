@@ -1,0 +1,21 @@
+﻿{
+  "access_token": "access_token",
+  "expires_in": "expires_in",
+  "token_type": "token_type",
+  "refresh_token": "refresh_token",
+  "PhoneNumberInvalid": "Phone number is invalid",
+  "Error_SA004": "Quá số lần nhận OTP. Vui lòng liên hệ CSKH!",
+  "SA001": "Can not find OTP",
+  "SA002": "OTP expired.",
+  "SA003": "OTP was authenticated.",
+  "Error_OTPNotFound": "Can not find OTP",
+  "SM004": "Shop memeber code or agency code or ativator code (aka. OutLet code) was existed.",
+  "SM018": "Role '{0}' is not exist.",
+  "SM019": "Organization unit(s) Id: {0} is/are not exist.",
+  "SM022": "Email was used by other partner.",
+  "SM023": "Email was used by other salesman.",
+  "SM024": "Identity card number was used by other partner.",
+  "SM025": "Tax code was used by other partner.",
+  "SM026": "Tax code can not update to empty.",
+  "SM027": "Email was used by other salesman."
+}

@@ -1,0 +1,21 @@
+﻿{
+  "access_token": "access_token",
+  "expires_in": "expires_in",
+  "token_type": "token_type",
+  "refresh_token": "refresh_token",
+  "PhoneNumberInvalid": "Số điện thoại không hợp lệ",
+  "Error_SA004": "Quá số lần nhận OTP. Vui lòng liên hệ CSKH!",
+  "SA001": "Mã OTP không chính xác",
+  "SA002": "OTP hết hạn",
+  "SA003": "OTP đã được xác thực",
+  "Error_OTPNotFound": "Không tìm thấy OTP",
+  "SM004": "Mã cửa hàng thành viêmn hoặc đại lý hoặc nhân viên kích hoạt (Outlet Code) đã tồn tại.",
+  "SM018": "Vai trò '{0}' không tồn tại.",
+  "SM019": "Id Organization Units: {0} không tồn tại.",
+  "SM022": "Địa chỉ Email đã được sử dụng bởi đối tác khác.",
+  "SM023": "Địa chỉ Email đã được sử dụng bởi NVKD khác.",
+  "SM024": "CMND/CCCD đã được sử dụng bởi đối tác khác.",
+  "SM025": "Mã số thuế đã được sử dụng bởi đối tác khác.",
+  "SM026": "Không thể cập nhật bỏ thông tin mã số thuế.",
+  "SM027": "Địa chỉ Email đã được sử dụng."
+}

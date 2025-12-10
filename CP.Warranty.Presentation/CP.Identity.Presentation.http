@@ -1,0 +1,6 @@
+@CP.Warranty.Presentation_HostAddress = http://localhost:5243
+
+GET {{CP.Warranty.Presentation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
